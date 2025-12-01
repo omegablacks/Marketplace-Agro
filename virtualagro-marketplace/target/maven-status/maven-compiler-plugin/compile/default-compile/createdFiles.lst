@@ -1,0 +1,6 @@
+com\jezael\agro\controller\ProductController.class
+com\jezael\agro\entity\Product.class
+com\jezael\agro\AgroApplication.class
+com\jezael\agro\entity\Category.class
+com\jezael\agro\repository\CategoryRepository.class
+com\jezael\agro\repository\ProductRepository.class

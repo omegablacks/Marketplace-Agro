@@ -1,0 +1,12 @@
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\AgroApplication.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\controller\AuthController.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\controller\ProductController.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\dto\AuthResponse.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\dto\LoginRequest.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\dto\RegisterRequest.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\entity\Category.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\entity\Product.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\entity\User.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\repository\CategoryRepository.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\repository\ProductRepository.java
+C:\Users\jezae\OneDrive\Desktop\Jeza\Universidad\Integrador\virtualagro-marketplace\src\main\java\com\jezael\agro\repository\UserRepository.java

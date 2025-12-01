@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VirtualAgro - Marketplace Agro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/css/styles.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#inicio">
+      <!-- <span class="brand-logo me-2"></span> -->
+      <div class="d-flex flex-column">
+        <img src="/img/Virtual-Agro.png" alt="Virtual Agro" class=".navbar-brand">
+        <!-- <span class="brand-title">VirtualAgro</span>
+        <span class="brand-subtitle">Marketplace Agro</span> -->
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categorias">Categorías</a></li>
+        <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="/registro.html">Registro</a></li>
+        <!-- <li class="nav-item ms-lg-3">
+          <a class="btn btn-success-soft" href="#productos">Explorar</a>
+        </li> -->
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-light" href="/auth/index.html">Iniciar sesión</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section id="inicio" class="hero-section">
+  <div class="container h-100">
+    <div class="row h-100 align-items-center">
+      <div class="col-lg-6">
+        <p class="hero-kicker">Conecta con el campo colombiano</p>
+        <h1 class="hero-title">Compra directo a productores agro</h1>
+        <p class="hero-subtitle">
+          Plataforma que conecta productores rurales con compradores urbanos,
+          garantizando trazabilidad, frescura y precios justos.
+        </p>
+        <div class="hero-search d-flex">
+          <input id="search-hero" class="form-control form-control-lg me-2" placeholder="Buscar papa, tomate, frutas...">
+          <button id="btn-search-hero" class="btn btn-success btn-lg">Buscar</button>
+        </div>
+        <div class="hero-metrics d-flex gap-4 mt-4">
+          <div>
+            <div class="metric-label">Productores</div>
+            <div class="metric-value">+25</div>
+          </div>
+          <div>
+            <div class="metric-label">Productos activos</div>
+            <div class="metric-value" id="hero-products-count">+0</div>
+          </div>
+          <div>
+            <div class="metric-label">Cobertura</div>
+            <div class="metric-value">Regional</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 d-none d-lg-block">
+        <div class="hero-panel">
+          <div class="hero-tag">Pedidos programados</div>
+          <div class="hero-card">
+            <span class="hero-card-label">Orden promedio</span>
+            <span class="hero-card-value">$180.000</span>
+          </div>
+          <div class="hero-card bottom">
+            <span class="hero-card-label">Tiempo de respuesta</span>
+            <span class="hero-card-value">Rápido</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-padding" id="categorias">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2 class="section-title mb-0">Categorías destacadas</h2>
+      <span class="section-caption">Filtra la oferta según tu necesidad</span>
+    </div>
+    <div id="category-filters" class="d-flex flex-wrap gap-2"></div>
+  </div>
+</section>
+
+<section class="section-padding bg-light" id="productos">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div>
+        <h2 class="section-title mb-0">Productos disponibles</h2>
+        <span class="section-caption">Oferta simulada</span>
+      </div>
+      <input id="search-main" type="text" class="form-control search-main" placeholder="Buscar en todos los productos">
+    </div>
+    <div id="products" class="row g-3"></div>
+    <div id="no-products" class="text-center text-muted mt-3 d-none">
+      No se encontraron productos con los filtros actuales.
+    </div>
+  </div>
+</section>
+
+<section class="section-padding" id="registro">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <h2 class="section-title">Registro de actores</h2>
+        <p class="section-caption mb-3">
+          Maqueta del flujo para productores, compradores institucionales
+          y administradores de la plataforma.
+        </p>
+        <form class="card p-3 shadow-sm border-0">
+          <div class="row g-2">
+            <div class="col-md-6">
+              <label class="form-label">Nombre</label>
+              <input class="form-control" placeholder="Ingresa tu nombre">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Apellido</label>
+              <input class="form-control" placeholder="Ingresa tu apellido">
+            </div>
+          </div>
+          <div class="mt-2">
+            <label class="form-label">Tipo de usuario</label>
+            <select class="form-select">
+              <option>Productor</option>
+              <option>Comprador</option>
+              <option>Administrador</option>
+            </select>
+          </div>
+          <div class="mt-2">
+            <label class="form-label">Municipio</label>
+            <input class="form-control" placeholder="Ej: Tunja, Sogamoso, etc.">
+          </div>
+          <div class="mt-2">
+            <label class="form-label">Número de contacto</label>
+            <input class="form-control" placeholder="Celular o WhatsApp">
+          </div>
+          <button type="button" class="btn btn-success w-100 mt-3">
+            Registrar (Sin funcionar)
+          </button>
+        </form>
+      </div>
+      <div class="col-lg-6 d-flex align-items-center">
+        <div>
+          <!-- <h5 class="mb-2">Notas para el docente</h5>
+          <ul class="small text-muted mb-0">
+            <li>Front en Bootstrap consumiendo API REST.</li>
+            <li>Spring Boot 3.3.3 + H2 con data.sql.</li>
+            <li>Arquitectura lista para roles y autenticación.</li>
+          </ul> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer text-center py-3 mt-4">
+  <div class="container text-muted small">
+    © 2025 VirtualAgro - Prototipo académico Marketplace Agro.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
